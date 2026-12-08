@@ -1,0 +1,96 @@
+{
+  "target": "Churn",
+  "test_size": 1402,
+  "test_churn_rate": 0.2646,
+  "best_baseline": "logistic_regression",
+  "best_params": {
+    "model__C": 1.0
+  },
+  "models": {
+    "logistic_regression": {
+      "accuracy": 0.7447,
+      "precision": 0.5115,
+      "recall": 0.779,
+      "f1": 0.6175,
+      "roc_auc": 0.8464,
+      "confusion_matrix": [
+        [
+          755,
+          276
+        ],
+        [
+          82,
+          289
+        ]
+      ]
+    },
+    "random_forest": {
+      "accuracy": 0.7732,
+      "precision": 0.556,
+      "recall": 0.7089,
+      "f1": 0.6232,
+      "roc_auc": 0.8357,
+      "confusion_matrix": [
+        [
+          821,
+          210
+        ],
+        [
+          108,
+          263
+        ]
+      ]
+    },
+    "xgboost": {
+      "accuracy": 0.7917,
+      "precision": 0.6295,
+      "recall": 0.5175,
+      "f1": 0.568,
+      "roc_auc": 0.839,
+      "confusion_matrix": [
+        [
+          918,
+          113
+        ],
+        [
+          179,
+          192
+        ]
+      ]
+    },
+    "lightgbm": {
+      "accuracy": 0.7625,
+      "precision": 0.5389,
+      "recall": 0.7089,
+      "f1": 0.6123,
+      "roc_auc": 0.8358,
+      "confusion_matrix": [
+        [
+          806,
+          225
+        ],
+        [
+          108,
+          263
+        ]
+      ]
+    },
+    "tuned_logistic_regression": {
+      "accuracy": 0.7447,
+      "precision": 0.5115,
+      "recall": 0.779,
+      "f1": 0.6175,
+      "roc_auc": 0.8464,
+      "confusion_matrix": [
+        [
+          755,
+          276
+        ],
+        [
+          82,
+          289
+        ]
+      ]
+    }
+  }
+}
